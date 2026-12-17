@@ -6,7 +6,8 @@ PARTS = ['Boss,', 'I', 'dreamed', 'I', 'showered,', 'dressed,', 'and', 'commuted
 
 
 def render() -> str:
-    return " ".join(PARTS)
+    text = " ".join(PARTS)
+    return text.strip()
 
 
 if __name__ == "__main__":
