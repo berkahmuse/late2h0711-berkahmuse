@@ -1,3 +1,4 @@
+# Entry: dreamed the whole commute. Deterministic; writes /output/entry.txt.
 import os
 
 PARTS = ['Boss,', 'I', 'dreamed', 'I', 'showered,', 'dressed,', 'and', 'commuted', '—', 'very', 'productive,', 'except', 'none', 'of', 'it', 'happened.', 'Actually', 'leaving', 'now,', 'coffee', 'in', 'hand.']
